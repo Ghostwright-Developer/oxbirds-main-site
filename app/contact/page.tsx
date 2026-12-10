@@ -1,7 +1,7 @@
 import { ButtonLink } from "@/components/button-link"
 import { ContactForm } from "@/components/contact-form"
 import { PortraitPanel } from "@/components/portrait-panel"
-import { emailjsServiceId, emailjsTemplateId } from "@/lib/emailjs"
+import { emailjsPublicKey, emailjsServiceId, emailjsTemplateId } from "@/lib/emailjs"
 import { pageMetadata } from "@/lib/page-metadata"
 import { callCta, contactTopics, siteConfig } from "@/lib/site-config"
 
@@ -20,7 +20,6 @@ export default async function ContactPage({
   const topicParam = params.topic
   const topic = typeof topicParam === "string" ? topicParam : undefined
   const initialMessage = (topic && contactTopics[topic]) ?? ""
-  const emailjsPublicKey = process.env.Key ?? ""
 
   return (
     <section className="container-site pb-16 pt-12 md:pb-24 md:pt-20">

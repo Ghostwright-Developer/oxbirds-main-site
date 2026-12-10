@@ -1,5 +1,4 @@
-// EmailJS service and template IDs are not secret; they only route the
-// request. The public key is read server-side from process.env.Key and
-// passed into the client form as a prop in app/contact/page.tsx.
-export const emailjsServiceId = "oxbird-sender"
-export const emailjsTemplateId = "template_eq20sql"
+// NEXT_PUBLIC_ variables must be referenced literally so Next.js can inline them.
+export const emailjsServiceId = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID || "oxbird-sender"
+export const emailjsTemplateId = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID || "oxbirds-main-site-form"
+export const emailjsPublicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || ""

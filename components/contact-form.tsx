@@ -88,7 +88,7 @@ export function ContactForm({
     const params = {
       from_name: name.trim(),
       from_email: email.trim(),
-      business_website: website.trim(),
+      website: website.trim() || "Not provided",
       message: normalizeMessage(message).trim(),
       source_page: sourcePage,
     }

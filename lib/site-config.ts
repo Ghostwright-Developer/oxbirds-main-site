@@ -93,7 +93,7 @@ export const pricing = {
     inclusions: [
       "Market research",
       "Account setup",
-      "Text, image and video ads",
+      "Ad copy and setup",
       "Reporting dashboard",
       "Technical integrations",
       "Conversion tracking",
@@ -117,7 +117,7 @@ export const pricing = {
   ],
   sharedInclusions: [
     "Weekly optimization",
-    "Creative asset refresh",
+    "Ongoing ad updates",
     "Daily monitoring",
     "Ongoing correspondence",
     "Monthly written performance update",

@@ -62,6 +62,19 @@ export const contactTopics: Record<string, string> = {
     "I'd like to discuss the Dominate plan (up to $10,000/month in ad spend).\n\nBusiness website:\nCurrent advertising channels:\nGoals:",
 }
 
+// The /99 landing page: flat $99/month management with $0 onboarding.
+export const offer99 = {
+  price: "$99",
+  onboardingPrice: "$0",
+  cta: {
+    label: "Start for $99/month",
+    href: "/contact?topic=offer99#contact-form",
+  },
+}
+
+contactTopics.offer99 =
+  "I'd like to get started with the $99/month management offer ($0 onboarding).\n\nBusiness website:\nCurrent advertising channels:\nGoals:"
+
 export const primaryNav = [
   { label: "Services", href: "/services" },
   { label: "Yelp Ads", href: "/yelp-ads" },

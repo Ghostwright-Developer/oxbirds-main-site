@@ -6,7 +6,6 @@ import { ManagementSection } from "@/components/home/management-section"
 import { OwnerSection } from "@/components/home/owner-section"
 import { CreativeGallery } from "@/components/creative-gallery"
 import { AdCreatives } from "@/components/ad-creatives"
-import { YelpFeature } from "@/components/yelp-feature"
 import { ReportingDemo } from "@/components/reporting-demo"
 import { TestimonialsSection } from "@/components/testimonials-section"
 import { CtaSection } from "@/components/cta-section"
@@ -16,7 +15,7 @@ import { offer99 } from "@/lib/site-config"
 
 export const metadata: Metadata = {
   title: "Personally managed ads for $99/month | oxbird",
-  description: "Google Ads, Meta and Yelp management for $99/month with $0 onboarding. No long-term contracts.",
+  description: "Google Ads management for $99/month with $0 onboarding. No long-term contracts.",
   alternates: { canonical: "/99" },
   robots: { index: false, follow: true },
 }
@@ -25,7 +24,7 @@ export default function Offer99Page() {
   return (
     <>
       <Offer99Hero />
-      <ProofSection />
+      <ProofSection featuredIds={["engraving", "barn", "dental"]} />
       <ManagementSection />
 
       <section aria-labelledby="creative-title" className="border-t border-border bg-card">
@@ -50,10 +49,6 @@ export default function Offer99Page() {
           </div>
         </div>
       </section>
-
-      <div className="border-t border-border pt-16 md:pt-24">
-        <YelpFeature />
-      </div>
 
       <section aria-labelledby="reporting-title" className="relative isolate overflow-hidden bg-ink-panel">
         <div aria-hidden="true" className="dark-panel-radial pointer-events-none absolute inset-0" />

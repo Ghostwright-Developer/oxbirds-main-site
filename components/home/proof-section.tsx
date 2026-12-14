@@ -4,10 +4,10 @@ import { Reveal } from "@/components/reveal"
 import { SectionHeading } from "@/components/section-heading"
 import { results } from "@/lib/site-config"
 
-const featuredIds = new Set(["engraving", "barber", "dental"])
+const defaultFeaturedIds = ["engraving", "barber", "dental"]
 
-export function ProofSection() {
-  const featuredResults = results.filter((result) => featuredIds.has(result.id))
+export function ProofSection({ featuredIds = defaultFeaturedIds }: { featuredIds?: string[] } = {}) {
+  const featuredResults = results.filter((result) => featuredIds.includes(result.id))
 
   return (
     <section aria-labelledby="proof-title" className="border-y border-border bg-card">

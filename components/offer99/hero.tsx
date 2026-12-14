@@ -1,9 +1,7 @@
-import Image from "next/image"
-import Link from "next/link"
 import { ButtonLink } from "@/components/button-link"
 import { PortraitPanel } from "@/components/portrait-panel"
 import { PlatformLogo } from "@/components/platform-logo"
-import { offer99, platforms, resultsCta, yelpBadge } from "@/lib/site-config"
+import { offer99, resultsCta } from "@/lib/site-config"
 
 export function Offer99Hero() {
   return (
@@ -20,7 +18,7 @@ export function Offer99Hero() {
           </h1>
           <div className="flex max-w-[36rem] flex-col gap-4 text-[17px] leading-relaxed text-ink-panel-muted md:text-[19px]">
             <p>
-              Oxbird manages Google Ads, Meta and Yelp campaigns with attention to your budget, tracking and lead
+              Oxbird manages your Google Ads campaigns with attention to your budget, tracking and lead
               quality. {offer99.onboardingPrice} onboarding. No long-term contracts.
             </p>
             <p className="text-ink-panel-foreground">
@@ -48,23 +46,10 @@ export function Offer99Hero() {
           </div>
 
           <div className="flex flex-col gap-3 border-t border-ink-panel-foreground/15 pb-8 pt-6 sm:flex-row sm:items-center sm:gap-5 md:pb-10">
-            <Link
-              href="/yelp-ads"
-              className="inline-flex w-fit items-center gap-2 rounded-lg bg-panel px-3 py-1.5 text-sm font-semibold text-ink-panel-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
-            >
-              <Image src={yelpBadge.src || "/placeholder.svg"} alt="" aria-hidden="true" width={24} height={24} className="size-6" />
-              Yelp Advertising Partner
-            </Link>
-            <ul className="flex flex-wrap items-center gap-x-4 gap-y-2" aria-label="Advertising platforms we manage">
-              {platforms
-                .filter((p) => p !== "Yelp")
-                .map((p) => (
-                  <li key={p} className="flex items-center gap-1.5 text-sm font-medium text-ink-panel-muted">
-                    <PlatformLogo platform={p} size={16} />
-                    {p}
-                  </li>
-                ))}
-            </ul>
+            <p className="flex items-center gap-2 text-sm font-medium text-ink-panel-muted">
+              <PlatformLogo platform="Google Ads" size={16} />
+              Google Ads management only
+            </p>
           </div>
         </div>
 

@@ -1,5 +1,6 @@
 import { ButtonLink, TextLink } from "@/components/button-link"
 import { CtaSection } from "@/components/cta-section"
+import { CreativeGallery } from "@/components/creative-gallery"
 import { PlatformLogo } from "@/components/platform-logo"
 import { PageIntro, SectionHeading } from "@/components/section-heading"
 import { YelpFeature } from "@/components/yelp-feature"
@@ -127,6 +128,19 @@ export default function ServicesPage() {
               </Reveal>
             ))}
           </ol>
+        </div>
+      </section>
+
+      <section aria-labelledby="creative-title" className="border-t border-border bg-card">
+        <div className="container-site flex flex-col gap-10 py-16 md:py-24">
+          <Reveal>
+            <SectionHeading
+              id="creative-title"
+              title="Creative built for the campaign."
+              intro="We bring copy, images, display assets and video into the work when the campaign calls for them."
+            />
+          </Reveal>
+          <CreativeGallery />
         </div>
       </section>
 

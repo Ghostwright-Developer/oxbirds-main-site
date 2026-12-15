@@ -4,6 +4,13 @@ import { Reveal } from "@/components/reveal"
 import { SectionHeading } from "@/components/section-heading"
 import { offer99, pricing, terms } from "@/lib/site-config"
 
+const inclusionOverrides: Record<string, string> = {
+  "Text, image and video ads": "Ad copy and setup",
+  "Creative asset refresh": "Ongoing ad updates",
+}
+
+const label = (i: string) => inclusionOverrides[i] ?? i
+
 export function Offer99Pricing() {
   return (
     <section aria-labelledby="pricing-preview-title" className="container-site py-16 md:py-24">
@@ -30,7 +37,7 @@ export function Offer99Pricing() {
                 {pricing.onboarding.inclusions.slice(0, 5).map((i) => (
                   <li key={i} className="flex items-start gap-2.5 text-[15px] text-ink">
                     <Check className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
-                    {i}
+                    {label(i)}
                   </li>
                 ))}
               </ul>
@@ -51,7 +58,7 @@ export function Offer99Pricing() {
                 {pricing.sharedInclusions.slice(0, 4).map((i) => (
                   <li key={i} className="flex items-start gap-2.5 text-[15px] text-ink-panel-foreground">
                     <Check className="mt-0.5 size-4 shrink-0 text-ink-panel-foreground" aria-hidden="true" />
-                    {i}
+                    {label(i)}
                   </li>
                 ))}
               </ul>
